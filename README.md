@@ -6,7 +6,7 @@ This is a personal account that I use for learning and messing around, no work r
 
 Please feel free to connect with me on LinkedIn, link is in my bio.  
 
-If you have any concern, please send me an email at my GMail account: ***Hire dot Jiawei at gmail dot com***. 
+If you have any concern, please send me an email at: ***Hire dot Jiawei at gmail dot com***. 
 
 -----------------------------------------------------------------------------------------------------
 <IMG SRC="ezgif-3-2f8ec3430b.gif">
